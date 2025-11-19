@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XINIIX .AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>body { margin: 0; font-family: system-ui, sans-serif; }</style>
+    
+        <link rel="manifest" href="manifest.json">
+        <meta name="theme-color" content="#2196F3">
+        <link rel="apple-touch-icon" href="icon-192.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        
+</head>
+<body>
+    https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221-PW9hUxKkB1VQeC4gHA3gvesJ1OHKHXF%22%5D,%22action%22:%22open%22,%22userId%22:%22106230204647279778933%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
+    
+        <script>
+          if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+              navigator.serviceWorker.register('./service-worker.js')
+                .then(reg => console.log('SW registered: ', reg))
+                .catch(err => console.log('SW registration failed: ', err));
+            });
+          }
+        </script>
+        
+</body>
+</html>
